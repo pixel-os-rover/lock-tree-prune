@@ -1,0 +1,1 @@
+Listens on a unix socket for stale package lock worktrees, prunes clean directories, respects NO_COLOR, and reports status via stderr and exit code.
