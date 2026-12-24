@@ -1,0 +1,5 @@
+# configured for lock-tree-prune (pixel-os-rover)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
